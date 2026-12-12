@@ -14,7 +14,7 @@
             (display letter)
             (sleep 1)
             (cursor-forward 1))
-          '("c" "h" "i" "c" "k" "e" "n"))
+          '("C" "H" "I" "C" "K" "E" "N"))
 
 (display " ")
 (for-each (lambda (letter)
@@ -30,7 +30,7 @@
             (display letter)
             (sleep 1)
             (cursor-forward 1))
-          '("c" "h" "i" "c" "k" "e" "n"))
+          '("C" "H" "I" "C" "K" "E" "N"))
 
 (display " ")
 (for-each (lambda (letter)
@@ -39,4 +39,4 @@
             (cursor-forward 1))
           '("r" "u" "l" "e" "s" "!"))
 
-(print "")
+(newline)
