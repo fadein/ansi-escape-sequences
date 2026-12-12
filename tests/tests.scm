@@ -12,30 +12,27 @@
 (display (save-cursor-position))
 (for-each (lambda (letter)
             (display letter)
-            (sleep 1)
             (cursor-forward 1))
           '("C" "H" "I" "C" "K" "E" "N"))
 
 (display " ")
 (for-each (lambda (letter)
             (display (set-text '(bg-black fg-yellow) letter))
-            (sleep 1)
             (cursor-forward 1))
           '("r" "o" "c" "k" "s" "!"))
 
+(sleep 1)
 (display (restore-cursor-position))
 (display (erase-line))
 
 (for-each (lambda (letter)
             (display letter)
-            (sleep 1)
             (cursor-forward 1))
           '("C" "H" "I" "C" "K" "E" "N"))
 
 (display " ")
 (for-each (lambda (letter)
             (display (set-text '(bg-red fg-white) letter))
-            (sleep 1)
             (cursor-forward 1))
           '("r" "u" "l" "e" "s" "!"))
 

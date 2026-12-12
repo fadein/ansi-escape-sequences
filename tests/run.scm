@@ -1,5 +1,3 @@
 (load "test-256-colors.scm")
 (newline)
-(display "The next test will run for about 30 seconds; press ^C to exit early")
-(newline)
 (load "tests.scm")
