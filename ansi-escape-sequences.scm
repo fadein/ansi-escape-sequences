@@ -27,7 +27,7 @@
           (chicken string))
   (import srfi-1)))
 
-;; http://ascii-table.com/ansi-escape-sequences.php
+;; https://web.archive.org/web/20210226122732/http://ascii-table.com/ansi-escape-sequences.php
 
 (define (csi . args)
   (string-append "\x1b["
